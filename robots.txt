@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /libs/
+Disallow: /models/
+Disallow: /koneksi.php
+Disallow: /logout.php
+
+Sitemap: https://attendance.test/sitemap.xml
